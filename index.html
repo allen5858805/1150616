@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高雄現代建築美學特展 | 空間與結構的對話</title>
+    <style>
+        :root {
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --primary-color: #1a252f;
+            --accent-color: #9a7b56;
+            --text-main: #2c3e50;
+            --text-muted: #7f8c8d;
+            --border-color: #e2e8f0;
+        }
+        * { 
+            box-sizing: border-box; 
+            margin: 0; 
+            padding: 0; 
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans TC", sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.7;
+            padding-bottom: 60px;
+        }
+        header {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            padding: 80px 20px;
+            text-align: center;
+            border-bottom: 5px solid var(--accent-color);
+        }
+        header h1 {
+            font-size: 32px;
+            font-weight: 600;
+            letter-spacing: 3px;
+            margin-bottom: 16px;
+        }
+        header p {
+            font-size: 16px;
+            color: #b2bec3;
+            font-weight: 300;
+            max-width: 700px;
+            margin: 0 auto;
+            letter-spacing: 1px;
+        }
+        .container {
+            max-width: 960px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+        .arch-card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.03);
+            margin-bottom: 50px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            transition: transform 0.3s ease;
+        }
+        .image-placeholder {
+            background-color: #eaedf1;
+            width: 100%;
+            height: 380px;
+            display: block;
+            position: relative;
+            overflow: hidden;
+        }
+        .image-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .file-badge {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background-color: rgba(26, 37, 47, 0.85);
+            color: #fff;
+            padding: 6px 14px;
+            font-size: 12px;
+            font-weight: 500;
+            letter-spacing: 1px;
+            border-radius: 4px;
+            backdrop-filter: blur(4px);
+        }
+        .content {
+            padding: 40px;
+        }
+        .meta-team {
+            font-size: 14px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+            border-left: 3px solid var(--accent-color);
+            padding-left: 12px;
+            font-weight: 500;
+        }
+        .title {
+            font-size: 26px;
+            color: var(--primary-color);
+            margin-bottom: 18px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+        .description {
+            font-size: 15px;
+            color: #4a5568;
+            text-align: justify;
+            margin-bottom: 30px;
+        }
+        .spec-table {
+            display: table;
+            width: 100%;
+            border-top: 1px solid var(--border-color);
+            padding-top: 24px;
+        }
+        .spec-row {
+            display: table-row;
+        }
+        .spec-label {
+            display: table-cell;
+            font-weight: 600;
+            width: 140px;
+            padding: 8px 0;
+            font-size: 14px;
+            color: var(--primary-color);
+            vertical-align: top;
+        }
+        .spec-value {
+            display: table-cell;
+            padding: 8px 0;
+            font-size: 14px;
+            color: #4a5568;
+            vertical-align: top;
+        }
+        footer {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 13px;
+            margin-top: 80px;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>高雄現代建築美學展 91422123 林語宸</h1>
+        <p>空間涵構與結構工法的當代對話 ‧ 四大標誌性公共建築巡禮</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Card 1: 衛武營 -->
+        <div class="arch-card">
+            <div class="image-placeholder">
+                <span class="file-badge">衛武營國家藝術文化中心</span>
+                <img src="003.jpg" alt="衛武營國家藝術文化中心">
+            </div>
+            <div class="content">
+                <h2 class="title">衛武營國家藝術文化中心</h2>
+                <div class="meta-team">設計團隊：荷蘭 Mecanoo 建築事務所 (Francine Houben)</div>
+                <p class="description">以當地盤根錯節的榕樹群為靈感，將其轉化為連續性的自由曲面屋頂與流線型的半戶外公共空間。建築打破了傳統劇院封閉的物理邊界，使「樹冠大廳」流暢地引入自然風與光影，完美融合了地景美學、當代複雜鋼構工法與頂尖的室內聲學設計。</p>
+                <div class="spec-table">
+                    <div class="spec-row">
+                        <div class="spec-label">核心概念</div>
+                        <div class="spec-value">有機地景、榕樹意象、無邊界流動空間</div>
+                    </div>
+                    <div class="spec-row">
+                        <div class="spec-label">結構與材質</div>
+                        <div class="spec-value">三維自由曲面鋼骨結構、造船工藝等級鋼板焊接</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 2: 大東 -->
+        <div class="arch-card">
+            <div class="image-placeholder">
+                <span class="file-badge">大東文化藝術中心</span>
+                <img src="002.jpg" alt="大東文化藝術中心">
+            </div>
+            <div class="content">
+                <h2 class="title">大東文化藝術中心</h2>
+                <div class="meta-team">設計團隊：MAYU architects (張瑪龍陳玉霖建築師事務所) + de Architekten Cie.</div>
+                <p class="description">主體外牆運用清水混凝土與幾何斜交網格（Diagrid）Ｘ形玻璃開窗，展現富有韻律感的立面層次。最顯著的特色在於半戶外廣場上懸浮的漏斗狀薄膜屋頂，宛如熱氣球般的張力結構，不僅具備強烈的視覺張力，更藉由熱浮力原理引導氣流，創造出適應南台灣氣候的微氣候通風散熱廊道。</p>
+                <div class="spec-table">
+                    <div class="spec-row">
+                        <div class="spec-label">核心概念</div>
+                        <div class="spec-value">微氣候調節、開放式流動中庭、幾何交織立面</div>
+                    </div>
+                    <div class="spec-row">
+                        <div class="spec-label">結構與材質</div>
+                        <div class="spec-value">清水模抗震結構、PTFE 高強度環保薄膜張力結構</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 3: 高流 -->
+        <div class="arch-card">
+            <div class="image-placeholder">
+                <span class="file-badge">高雄流行音樂中心</span>
+                <img src="001.jpg" alt="高雄流行音樂中心">
+            </div>
+            <div class="content">
+                <h2 class="title">高雄流行音樂中心</h2>
+                <div class="meta-team">設計團隊：西班牙 MADE IN 建築團隊 (Manuel Alvarez Monteserin Lahoz)</div>
+                <p class="description">運用前衛的仿生建築（Bionic Architecture）手法，將海洋城市的在地元素具象化。主體建築「高低塔」結合六角形蜂巢結構帷幕牆，呈現海浪起伏與珊瑚礁的幾何意象。室外鋼構骨架與非線性幾何皮層的交錯，在日間與夜間的立面光影上皆充滿戲劇性的視覺層次。</p>
+                <div class="spec-table">
+                    <div class="spec-row">
+                        <div class="spec-label">核心概念</div>
+                        <div class="spec-value">仿生海洋意象、蜂巢幾何、多功能音樂聚落</div>
+                    </div>
+                    <div class="spec-row">
+                        <div class="spec-label">結構與材質</div>
+                        <div class="spec-value">複雜空間網架鋼結構、非線性幾何帷幕牆系統</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 4: 市圖總館 -->
+        <div class="arch-card">
+            <div class="image-placeholder">
+                <span class="file-badge">高雄市立圖書館總館</span>
+                <img src="004.jpg" alt="高雄市立圖書館總館">
+            </div>
+            <div class="content">
+                <h2 class="title">高雄市立圖書館總館</h2>
+                <div class="meta-team">設計團隊：劉培森建築師事務所 + 日本竹中工務店</div>
+                <p class="description">為全球首座採用「懸吊式結構（Suspension Structure）」的綠建築圖書館。工程採取罕見的由上往下施工法，以四座巨型筒狀核心結構（Megacore）支撐，內部鋼棒懸吊樓板，創造出地面層及各樓層內部完全「無柱」的通透挑高空間。高穿透性的玻璃帷幕完美消弭了室內外的視覺界線，並結合了中央巨型巨樹天井，形成「館中有樹、樹中有館」的都市綠廊。</p>
+                <div class="spec-table">
+                    <div class="spec-row">
+                        <div class="spec-label">核心概念</div>
+                        <div class="spec-value">懸吊無柱空間、館中有樹、穿透性綠建築</div>
+                    </div>
+                    <div class="spec-row">
+                        <div class="spec-label">結構與材質</div>
+                        <div class="spec-value">鋼骨懸吊結構系統、巨型箱型鋼柱、高效能複層玻璃帷幕</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 高雄現代建築美學展 ‧ 空間、結構與地景的當代對話</p>
+    </footer>
+
+</body>
+</html>
